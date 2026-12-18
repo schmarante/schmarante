@@ -54,7 +54,7 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <text x="86.4" y="376.0" class="rule">──────────────────────────────────────────────────</text>
 <text x="24.0" y="392.0" class="key" textLength="54.6" lengthAdjust="spacingAndGlyphs">Uptime:</text>
 <text x="78.6" y="392.0" class="dots" textLength="93.6" lengthAdjust="spacingAndGlyphs"> .......... </text>
-<text x="172.2" y="392.0" class="value" textLength="210.6" lengthAdjust="spacingAndGlyphs">44 years, 5 months, 25 days</text>
+<text x="172.2" y="392.0" class="value" textLength="210.6" lengthAdjust="spacingAndGlyphs">44 years, 5 months, 26 days</text>
 <text x="24.0" y="408.0" class="key" textLength="70.2" lengthAdjust="spacingAndGlyphs">Location:</text>
 <text x="94.2" y="408.0" class="dots" textLength="78.0" lengthAdjust="spacingAndGlyphs"> ........ </text>
 <text x="172.2" y="408.0" class="value" textLength="54.6" lengthAdjust="spacingAndGlyphs">Germany</text>
@@ -84,7 +84,7 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <text x="632.4" y="440.0" class="rule">───────────────────────────────</text>
 <text x="515.4" y="456.0" class="key" textLength="46.8" lengthAdjust="spacingAndGlyphs">Repos:</text>
 <text x="562.2" y="456.0" class="dots" textLength="93.6" lengthAdjust="spacingAndGlyphs"> .......... </text>
-<text x="655.8" y="456.0" class="value">8 (⭐ 7)</text>
+<text x="655.8" y="456.0" class="value">8 (⭐ 8)</text>
 <text x="515.4" y="472.0" class="key" textLength="93.6" lengthAdjust="spacingAndGlyphs">Contributed:</text>
 <text x="609.0" y="472.0" class="dots" textLength="46.8" lengthAdjust="spacingAndGlyphs"> .... </text>
 <text x="655.8" y="472.0" class="value" textLength="15.6" lengthAdjust="spacingAndGlyphs">14</text>
